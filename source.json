@@ -1,6 +1,16 @@
 {
   "owner": "pkgxdev",
   "repo": "setup",
-  "version": "",
-  "url": "https://github.com/pkgxdev/setup"
+  "version": "v5.0.0",
+  "commit_sha": "4d4ae97af87ccb39ab8be4e073dea697fef2c6f7",
+  "url": "https://github.com/pkgxdev/setup",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "node_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/node-artifacts/pkgxdev/setup/v5.0.0/sha256-be77acd06cdc0be3fdfab25a6b1da4cd852d21682eca0e0a9f33cc4c01a45255.tar.gz",
+    "sha256": "be77acd06cdc0be3fdfab25a6b1da4cd852d21682eca0e0a9f33cc4c01a45255",
+    "size_bytes": 960568
+  }
 }
