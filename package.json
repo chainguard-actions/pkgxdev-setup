@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "semver": "^7.8.6",
+    "tar": "^8.2.2",
+    "unzipper": "^0.12.5"
+  },
+  "scripts": {
+    "dist": "npx esbuild ./action.js --bundle --platform=node --target=node24 --outfile=./action.js --allow-overwrite --minify --external:@aws-sdk/client-s3"
+  }
+}

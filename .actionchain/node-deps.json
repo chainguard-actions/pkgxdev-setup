@@ -1,0 +1,10 @@
+{
+  "status": "unbundlable",
+  "entries": [
+    {
+      "path": "action.js",
+      "status": "unbundlable",
+      "reason": "Could not resolve \"@aws-sdk/client-s3\""
+    }
+  ]
+}
